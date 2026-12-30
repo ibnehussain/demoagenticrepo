@@ -4,7 +4,7 @@ description: Explains the repository for new contributors
 on: workflow_dispatch
 permissions:
   contents: read
-  copilot-request: write
+  copilot-requests: write
 engine: copilot
 ---
 
