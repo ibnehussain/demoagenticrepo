@@ -1,0 +1,5 @@
+# Code owners are automatically requested to review pull requests.
+# Later rules take precedence over earlier ones.
+
+# Azhar (@ibnehussain) owns everything in this repository.
+* @ibnehussain
