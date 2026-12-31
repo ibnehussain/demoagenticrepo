@@ -37,3 +37,7 @@ venv.bak/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Logs
+.github/aw/logs/
+*.log
