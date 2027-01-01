@@ -8,7 +8,7 @@ A responsive weather dashboard application built with Python (Flask) and vanilla
 - Dynamic responsive UI with weather-themed styling.
 - Secure backend API endpoint with validation and error handling.
 
-## Setup & Running
+## Setup & Running for Weather App locally
 
 1. **Install dependencies:**
    ```bash

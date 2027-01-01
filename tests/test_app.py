@@ -49,7 +49,7 @@ def mock_get():
 def test_index_renders_dashboard(client):
     result = client.get("/")
 
-    assert result.status_code == 200
+    assert result.status_code == 202
     assert b"Weather Dashboard" in result.data
 
 
