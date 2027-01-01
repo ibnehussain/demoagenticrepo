@@ -17,7 +17,7 @@ safe-outputs:
   add-comment:
     max: 1
     hide-older-comments: true
-  noop: 
+  noop:
     max: 1
 ---
 

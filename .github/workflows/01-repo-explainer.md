@@ -1,9 +1,8 @@
 ---
-name: Repo Explainer
-description: Explains the repository for new contributors
-on: workflow_dispatch
+description: Explains how the weather app is built.
+on: workflow_dispatch # manual trigger
 permissions:
-  contents: read
+  contents: read 
   copilot-requests: write
 engine: copilot
 ---
